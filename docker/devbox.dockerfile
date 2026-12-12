@@ -22,7 +22,7 @@ ENV UV_PROJECT_ENVIRONMENT "/opt/venv"
 ENV PATH "/opt/venv/bin:${PATH}"
 
 # Install uv
-COPY --from=ghcr.io/astral-sh/uv:0.13.1@sha256:4a1f3666816dafadd20ceb71eac9a7d56d7ef30279f7d64048519ab901ada336 /uv /usr/local/bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 /uv /usr/local/bin/uv
 
 RUN mkdir /app && chown ${UID}:${GID} /app
 
